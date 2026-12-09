@@ -15,5 +15,5 @@ example (m n : ℕ) : Even n → Even (m * n) := by
   use m * k
   -- use hk to eliminate n in goal
   rw [hk]
-  -- prove equality in goal using ring laws
-  ring
+  -- prove equality in goal using distributive law
+  rw [left_distrib]
